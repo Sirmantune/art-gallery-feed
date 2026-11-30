@@ -14,7 +14,7 @@ Images are loaded relative to: `https://raw.githubusercontent.com/Sirmantune/art
 2. Convert to WebP (long side ≤ 2880 px, short side ≥ 1440 px ideally, quality ~85) and put it in
    `images/YYYY-MM/<slug>.webp`.
 3. Get the SHA-256: `sha256sum images/2026-12/<slug>.webp` (lowercase hex) and the pixel width/height.
-4. Add an entry to `works` in `feed.json` (see the schema below / `FEED_SCHEMA.md` in the app project),
+4. Add an entry to `works` in `feed.json` (see the format below and `FEED_SCHEMA.md` in this repo),
    set `addedMonth` to the month (e.g. `2026-12`) and bump `updated`.
 5. Validate the JSON (e.g. `python3 -m json.tool feed.json`) **before** pushing. A broken file is ignored by
    the app (people keep what they have), but nobody gets new art until it's fixed.
