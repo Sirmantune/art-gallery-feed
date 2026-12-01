@@ -1,5 +1,130 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-29",
-  "works": []
+  "updated": "2026-12-01",
+  "works": [
+    {
+      "id": "2026-12-01",
+      "title": "Grove of the Archdruid",
+      "artist": "jaen nighly butler",
+      "country": "United States",
+      "style": [
+        "Digital",
+        "Fantasy"
+      ],
+      "mood": [
+        "Calm",
+        "Dreamy"
+      ],
+      "description": "A lone robed figure sits in a shaft of winter light beneath snow-laden branches, drawn in jaen nighly butler's ink-and-shadow style and coloured in icy blues.",
+      "image": "images/2026-12/jaen-nighly-butler_grove-of-the-archdruid.webp",
+      "width": 2254,
+      "height": 2880,
+      "sha256": "bd5b1a0bd6532748e1f3eec412b4c56312193e3fc12d520592af431ffbae8589",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://jnbutler.art/",
+      "attribution": "“Grove of the Archdruid” by jaen nighly butler (jnb.art), CC BY 4.0",
+      "identityNote": "Trans woman (stated on the artist’s own site)",
+      "identitySourceUrl": "https://jnbutler.art/",
+      "addedMonth": "2026-12"
+    },
+    {
+      "id": "2026-12-02",
+      "title": "Berlin Friedrichstraße Utopia 2048",
+      "artist": "Aerroscape (Alexander Rommel) & Lino Zeddies",
+      "country": "Germany",
+      "year": 2023,
+      "style": [
+        "Digital",
+        "Sci-Fi"
+      ],
+      "mood": [
+        "Joyful",
+        "Bold"
+      ],
+      "description": "A hopeful aerial view of Berlin in 2048: terraced green roofs, solar power, airships, clean canals and walkable streets. Painted by Aerroscape for the cover of Lino Zeddies' novel Utopia 2048.",
+      "image": "images/2026-12/aerroscape-zeddies_berlin-friedrichstrasse-utopia-2048.webp",
+      "width": 2880,
+      "height": 2157,
+      "sha256": "fc30c2e0dcb01e8aae01f625e0253d887126d8976b0eb5857370551cd1010ca6",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://realutopien.info/visuals/berlin-friedrichstrasse-utopia-2048/",
+      "attribution": "“Berlin Friedrichstraße Utopia 2048” by Lino Zeddies & Aerroscape, CC BY-SA 4.0",
+      "addedMonth": "2026-12"
+    },
+    {
+      "id": "2026-12-03",
+      "title": "Gagarin's Breakfast",
+      "artist": "Alexey Akindinov",
+      "country": "Russia",
+      "year": 2026,
+      "style": [
+        "Space Art",
+        "Surreal"
+      ],
+      "mood": [
+        "Bold",
+        "Dreamy"
+      ],
+      "description": "Yuri Gagarin takes tea with a samovar and bubliki aboard an ornately patterned spacecraft, Earth glowing through the porthole. Oil on canvas, the artist's 2026 replica of his 2012 original.",
+      "image": "images/2026-12/alexey-akindinov_gagarins-breakfast.webp",
+      "width": 2880,
+      "height": 1920,
+      "sha256": "38cb1f4ae2592faf2b0e98b35c1d28cafc367787d643f26c79ab8cbb0cfd2812",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexey_Akindinov._Gagarin_Breakfast._2026.jpg",
+      "attribution": "Gagarin's Breakfast. Author – artist Alexey Akindinov, photo from the artist's official website www.akindinov.com, CC BY-SA 4.0",
+      "addedMonth": "2026-12"
+    },
+    {
+      "id": "2026-12-04",
+      "title": "Fun After School",
+      "artist": "Raghavendra Kamath (raghukamath)",
+      "country": "India",
+      "year": 2019,
+      "style": [
+        "Digital"
+      ],
+      "mood": [
+        "Calm",
+        "Joyful"
+      ],
+      "description": "A boy crouches by a stream at sunset to catch tadpoles in a jar, a nostalgic memory of walking home from school past the paddy fields. Painted digitally with free and open-source tools.",
+      "image": "images/2026-12/raghavendra-kamath_fun-after-school.webp",
+      "width": 2880,
+      "height": 2037,
+      "sha256": "8b8657711bbca116427a88af6d0a485d729c3eb407bc045d60b0d9c112e32d28",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fun_After_School.png",
+      "attribution": "“Fun After School” by Raghavendra Kamath (raghukamath), CC BY-SA 4.0, via Wikimedia Commons",
+      "addedMonth": "2026-12"
+    },
+    {
+      "id": "2026-12-05",
+      "title": "Mountain",
+      "artist": "Camille Chatelain",
+      "country": "Netherlands",
+      "year": 2022,
+      "style": [
+        "Abstract"
+      ],
+      "mood": [
+        "Bold",
+        "Joyful"
+      ],
+      "description": "Mount Fuji rises over a dense, jewel-coloured Shibuya in this 2.5-metre oil painting, every building picked out in bright mosaic-like strokes.",
+      "image": "images/2026-12/camille-chatelain_mountain.webp",
+      "width": 2880,
+      "height": 2218,
+      "sha256": "00c30955f0e05c2dd7705966402abbc6232905334663573e46a135a9e4fef9f9",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountain_by_Camille_Chatelain.jpg",
+      "attribution": "“Mountain” by Camille Chatelain, CC BY-SA 4.0, via Wikimedia Commons",
+      "addedMonth": "2026-12"
+    }
+  ]
 }
